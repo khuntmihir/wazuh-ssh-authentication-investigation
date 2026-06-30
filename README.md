@@ -246,16 +246,19 @@ Rule 5760 triggered.
 
 ---
 
-# Future Improvements
+Through this investigation I learned:
 
-- Detect SSH brute-force attacks.
-- Create custom Wazuh detection rules.
-- Integrate additional Linux endpoints.
-- Deploy Suricata for network monitoring.
-- Investigate malware detection alerts.
-- Build automated alert response workflows.
+• How Wazuh collects Linux authentication logs.
 
----
+• How SSH authentication failures are detected.
+
+• How to investigate alerts using the Threat Hunting dashboard.
+
+• How to inspect raw log events.
+
+• How Wazuh maps alerts to the MITRE ATT&CK framework.
+
+• How a SOC analyst documents findings and recommends mitigation.
 
 # Conclusion
 
